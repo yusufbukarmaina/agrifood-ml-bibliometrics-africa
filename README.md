@@ -40,13 +40,6 @@ OpenAlex (open scholarly index, CC0 licence), accessed through the REST API.
 - Number of records: YOUR_NUMBER
 - Reproduce: `python src/collect_data.py` (requires a free OpenAlex API key in `.env`)
 
-## Known limitations
-- OpenAlex coverage varies by region and language, and may under-represent African and non-English publications.
-- Keyword queries can miss relevant papers and include irrelevant ones.
-- Records are a snapshot taken on the extraction date, and citation counts change over time.
->>>>>>> af495f80d2a1570a54e3592abdbf13aa20f9c40f
-
-
 ## Methods
 
 Bibliometric analysis, network analysis (networkx), topic modelling (BERTopic).
