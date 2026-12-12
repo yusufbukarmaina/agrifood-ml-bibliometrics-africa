@@ -1,0 +1,21 @@
+{
+  "records_raw": 1354,
+  "dropped_duplicate_id": 0,
+  "dropped_missing_title_or_year": 0,
+  "dropped_duplicate_title": 8,
+  "records_final": 1346,
+  "year_min": 2015,
+  "year_max": 2026,
+  "pct_missing_abstract": 13.1,
+  "pct_missing_doi": 2.2,
+  "pct_international_collab": 45.7,
+  "works_without_african_affiliation": 29,
+  "authorship_rows": 7524,
+  "unique_authors": 4858,
+  "unique_institutions": 1496,
+  "unique_countries": 117,
+  "topic_rows": 4038,
+  "unique_topics": 307,
+  "keyword_rows": 14320,
+  "date_run": "2026-12-12"
+}
