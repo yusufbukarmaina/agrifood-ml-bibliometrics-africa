@@ -1,0 +1,118 @@
+﻿country_code,country,region,papers,n_partner_countries,collaboration_strength,betweenness,cluster
+IN,India,Non-African,132,71,355,0.3522,4
+EG,Egypt,African,252,63,342,0.361,1
+SA,Saudi Arabia,Non-African,127,61,323,0.2486,1
+US,United States,Non-African,99,57,245,0.2303,3
+NG,Nigeria,African,315,53,180,0.125,3
+CN,China,Non-African,73,49,168,0.0333,1
+ET,Ethiopia,African,119,45,161,0.0071,4
+ZA,South Africa,African,113,45,144,0.0617,3
+KE,Kenya,African,82,49,144,0.0771,3
+MA,Morocco,African,161,43,131,0.113,2
+PK,Pakistan,Non-African,31,41,118,0.0007,1
+KR,South Korea,Non-African,31,35,100,0.0465,5
+FR,France,Non-African,47,36,92,0.0724,2
+NL,Netherlands,Non-African,25,34,85,0.0067,2
+GB,United Kingdom,Non-African,42,28,84,0.0358,3
+GH,Ghana,African,57,35,82,0.0425,2
+MX,Mexico,Non-African,19,31,81,0.0127,5
+DE,Germany,Non-African,26,36,80,0.0067,1
+TN,Tunisia,African,54,35,77,0.0587,1
+MY,Malaysia,Non-African,25,29,75,0.0167,1
+AU,Australia,Non-African,16,36,74,0.0001,2
+ES,Spain,Non-African,22,35,72,0.0067,5
+BD,Bangladesh,Non-African,13,35,66,0.0297,4
+IT,Italy,Non-African,18,30,64,0.0002,2
+CA,Canada,Non-African,24,30,63,0.0016,2
+JO,Jordan,Non-African,19,19,59,0.0,1
+AE,United Arab Emirates,Non-African,20,22,53,0.0,1
+TR,Turkiye,Non-African,13,28,40,0.0,1
+IR,Iran,Non-African,10,24,37,0.0,1
+HU,HU,Non-African,16,19,36,0.0001,1
+AO,Angola,African,6,14,35,0.0,5
+UG,Uganda,African,39,17,35,0.0166,3
+IQ,Iraq,Non-African,9,22,32,0.0001,1
+DZ,Algeria,African,57,20,32,0.0019,1
+JP,Japan,Non-African,10,23,32,0.0166,4
+BE,Belgium,Non-African,9,22,32,0.0001,2
+AT,Austria,Non-African,6,26,31,0.0001,2
+SD,Sudan,African,14,15,31,0.0,1
+CO,Colombia,Non-African,9,22,30,0.0,5
+ID,Indonesia,Non-African,9,21,29,0.0,4
+PR,PR,Non-African,5,9,29,0.0,5
+SN,Senegal,African,21,13,28,0.0,2
+CI,Cote d'Ivoire,African,15,16,28,0.0,2
+RU,RU,Non-African,11,17,27,0.0,1
+DO,DO,Non-African,4,9,26,0.0,5
+TZ,Tanzania,African,27,13,26,0.0,3
+PL,Poland,Non-African,6,19,26,0.0,4
+ZW,Zimbabwe,African,16,13,25,0.0,4
+RW,Rwanda,African,35,14,25,0.0165,3
+NP,NP,Non-African,5,15,24,0.0,4
+PH,PH,Non-African,5,16,23,0.0,2
+BR,Brazil,Non-African,6,20,23,0.0,4
+SE,Sweden,Non-African,9,16,22,0.0,1
+LB,LB,Non-African,8,12,18,0.0,1
+TW,TW,Non-African,6,13,18,0.0,4
+VN,Vietnam,Non-African,6,15,17,0.0,4
+OM,Oman,Non-African,5,12,17,0.0,4
+CD,DR Congo,African,7,11,17,0.0001,2
+BG,BG,Non-African,2,15,17,0.0,4
+ML,Mali,African,4,12,15,0.0,2
+AZ,AZ,Non-African,3,12,13,0.0,1
+BH,BH,Non-African,4,7,13,0.0,1
+LK,LK,Non-African,8,7,13,0.0,3
+TH,Thailand,Non-African,4,8,12,0.0,1
+IE,Ireland,Non-African,4,10,12,0.0,3
+ZM,Zambia,African,19,6,11,0.0,3
+LT,LT,Non-African,4,8,10,0.0,3
+GR,Greece,Non-African,4,8,10,0.0,5
+MW,Malawi,African,9,6,9,0.0,3
+PT,Portugal,Non-African,4,8,9,0.0,2
+FI,Finland,Non-African,3,9,9,0.0,4
+CH,Switzerland,Non-African,4,6,8,0.0,2
+KW,KW,Non-African,3,6,8,0.0,1
+HK,Hong Kong,Non-African,1,8,8,0.0,2
+PE,PE,Non-African,2,6,7,0.0,3
+CM,Cameroon,African,19,5,7,0.0,3
+BW,Botswana,African,6,5,7,0.0,4
+BJ,Benin,African,12,5,6,0.0166,2
+NA,Namibia,African,7,2,6,0.0,3
+GE,GE,Non-African,1,6,6,0.0,1
+CZ,CZ,Non-African,1,5,5,0.0,2
+BN,BN,Non-African,4,2,5,0.0,3
+AL,AL,Non-African,1,5,5,0.0,2
+NZ,New Zealand,Non-African,2,5,5,0.0,1
+MZ,Mozambique,African,3,4,5,0.0,3
+SL,Sierra Leone,African,5,2,4,0.0,1
+LU,LU,Non-African,1,4,4,0.0,2
+KG,KG,Non-African,1,4,4,0.0,1
+YE,YE,Non-African,1,4,4,0.0,4
+SS,South Sudan,African,2,4,4,0.0,5
+IL,IL,Non-African,1,4,4,0.0,3
+CY,CY,Non-African,1,3,3,0.0,1
+MO,MO,Non-African,1,3,3,0.0,1
+XK,XK,Non-African,1,3,3,0.0,4
+UZ,UZ,Non-African,1,3,3,0.0,1
+SG,Singapore,Non-African,2,3,3,0.0,1
+QA,Qatar,Non-African,1,3,3,0.0,5
+RO,RO,Non-African,1,3,3,0.0,5
+MN,MN,Non-African,1,3,3,0.0,1
+LY,Libya,African,5,2,3,0.0,1
+BF,Burkina Faso,African,2,2,2,0.0,4
+TG,Togo,African,1,2,2,0.0,2
+SY,SY,Non-African,1,2,2,0.0,1
+SO,Somalia,African,3,2,2,0.0,1
+EC,EC,Non-African,1,2,2,0.0,5
+DK,Denmark,Non-African,2,2,2,0.0,3
+SC,Seychelles,African,2,2,2,0.0,4
+PS,PS,Non-African,1,2,2,0.0,3
+GM,Gambia,African,2,1,1,0.0,3
+NO,Norway,Non-African,1,1,1,0.0,1
+GN,Guinea,African,2,1,1,0.0,2
+MR,Mauritania,African,2,1,1,0.0,2
+MG,Madagascar,African,1,1,1,0.0,4
+GA,Gabon,African,1,0,0,0.0,6
+NE,Niger,African,2,0,0,0.0,9
+KM,Comoros,African,1,0,0,0.0,7
+MU,Mauritius,African,1,0,0,0.0,8

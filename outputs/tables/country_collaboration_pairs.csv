@@ -1,0 +1,933 @@
+﻿country_a,country_b,joint_papers,type
+Egypt,Saudi Arabia,75,African-Non-African
+Ethiopia,India,43,African-Non-African
+China,Egypt,41,African-Non-African
+India,Saudi Arabia,39,Non-African-Non-African
+Egypt,India,32,African-Non-African
+Egypt,United States,25,African-Non-African
+Nigeria,United States,25,African-Non-African
+France,Morocco,18,African-Non-African
+United Kingdom,Nigeria,18,African-Non-African
+Saudi Arabia,Tunisia,18,African-Non-African
+Kenya,United States,18,African-Non-African
+India,United States,17,Non-African-Non-African
+Nigeria,South Africa,17,African-African
+Ethiopia,United States,14,African-Non-African
+Egypt,Pakistan,14,African-Non-African
+China,Saudi Arabia,14,Non-African-Non-African
+India,Nigeria,14,African-Non-African
+Saudi Arabia,United States,14,Non-African-Non-African
+Ethiopia,Saudi Arabia,13,African-Non-African
+Canada,Morocco,13,African-Non-African
+Pakistan,Saudi Arabia,13,Non-African-Non-African
+South Korea,Saudi Arabia,13,Non-African-Non-African
+Jordan,Saudi Arabia,12,Non-African-Non-African
+India,South Africa,12,African-Non-African
+Egypt,Jordan,12,African-Non-African
+United Kingdom,South Africa,11,African-Non-African
+Germany,Egypt,11,African-Non-African
+Bangladesh,India,11,Non-African-Non-African
+Malaysia,Saudi Arabia,11,Non-African-Non-African
+China,Pakistan,10,Non-African-Non-African
+India,South Korea,10,Non-African-Non-African
+Egypt,HU,10,African-Non-African
+China,United States,10,Non-African-Non-African
+India,Kenya,9,African-Non-African
+Australia,India,9,Non-African-Non-African
+United Arab Emirates,Egypt,9,African-Non-African
+South Korea,Pakistan,8,Non-African-Non-African
+United States,South Africa,8,African-Non-African
+India,Malaysia,8,Non-African-Non-African
+Ethiopia,Kenya,8,African-African
+Morocco,Netherlands,8,African-Non-African
+Egypt,Malaysia,8,African-Non-African
+Ethiopia,South Korea,8,African-Non-African
+Kenya,Nigeria,8,African-African
+China,Ethiopia,7,African-Non-African
+India,Mexico,7,Non-African-Non-African
+Netherlands,United States,7,Non-African-Non-African
+Ghana,India,7,African-Non-African
+India,Tunisia,7,African-Non-African
+Ghana,Saudi Arabia,6,African-Non-African
+China,India,6,Non-African-Non-African
+Morocco,United States,6,African-Non-African
+Nigeria,Tanzania,6,African-African
+India,Morocco,6,African-Non-African
+Germany,United States,6,Non-African-Non-African
+China,Ghana,6,African-Non-African
+Germany,Kenya,6,African-Non-African
+India,Jordan,6,Non-African-Non-African
+Saudi Arabia,Sudan,6,African-Non-African
+France,Netherlands,6,Non-African-Non-African
+France,Senegal,6,African-Non-African
+Bangladesh,Mexico,5,Non-African-Non-African
+United Kingdom,Pakistan,5,Non-African-Non-African
+Australia,United States,5,Non-African-Non-African
+Canada,India,5,Non-African-Non-African
+Canada,United States,5,Non-African-Non-African
+LK,South Africa,5,African-Non-African
+Kenya,Tanzania,5,African-African
+Spain,Mexico,5,Non-African-Non-African
+Malaysia,Nigeria,5,African-Non-African
+Ghana,United States,5,African-Non-African
+Tanzania,United States,5,African-Non-African
+Ghana,Netherlands,5,African-Non-African
+Kenya,Netherlands,5,African-Non-African
+Nigeria,Saudi Arabia,5,African-Non-African
+Namibia,Nigeria,5,African-African
+Kenya,Uganda,5,African-African
+Algeria,France,5,African-Non-African
+Australia,Morocco,5,African-Non-African
+Rwanda,United States,5,African-Non-African
+Malaysia,South Africa,5,African-Non-African
+Egypt,Italy,5,African-Non-African
+Ethiopia,Mexico,5,African-Non-African
+Egypt,Iran,5,African-Non-African
+Saudi Arabia,South Africa,5,African-Non-African
+Angola,Spain,5,African-Non-African
+Angola,PR,5,African-Non-African
+Germany,Saudi Arabia,5,Non-African-Non-African
+Ethiopia,South Africa,5,African-African
+United Arab Emirates,Pakistan,5,Non-African-Non-African
+China,Nigeria,5,African-Non-African
+Morocco,Senegal,5,African-African
+United Arab Emirates,Saudi Arabia,5,Non-African-Non-African
+Egypt,Sweden,5,African-Non-African
+Italy,United States,5,Non-African-Non-African
+Spain,PR,5,Non-African-Non-African
+Italy,Tunisia,5,African-Non-African
+Ghana,Morocco,5,African-African
+China,Kenya,4,African-Non-African
+Mexico,South Africa,4,African-Non-African
+Australia,China,4,Non-African-Non-African
+Nigeria,Pakistan,4,African-Non-African
+India,Pakistan,4,Non-African-Non-African
+United Kingdom,Morocco,4,African-Non-African
+Australia,Kenya,4,African-Non-African
+Kenya,South Africa,4,African-African
+United Kingdom,Malaysia,4,Non-African-Non-African
+Uganda,United States,4,African-Non-African
+Netherlands,Uganda,4,African-Non-African
+Jordan,Malaysia,4,Non-African-Non-African
+Germany,South Africa,4,African-Non-African
+Egypt,South Africa,4,African-African
+Kenya,Mexico,4,African-Non-African
+Egypt,South Korea,4,African-Non-African
+India,Iran,4,Non-African-Non-African
+United Kingdom,India,4,Non-African-Non-African
+Pakistan,South Africa,4,African-Non-African
+DO,South Korea,4,Non-African-Non-African
+DO,Spain,4,Non-African-Non-African
+Angola,Mexico,4,African-Non-African
+Angola,South Korea,4,African-Non-African
+Angola,DO,4,African-Non-African
+Bangladesh,Kenya,4,African-Non-African
+China,United Kingdom,4,Non-African-Non-African
+Algeria,United Kingdom,4,African-Non-African
+Egypt,RU,4,African-Non-African
+France,United States,4,Non-African-Non-African
+DO,PR,4,Non-African-Non-African
+Cote d'Ivoire,Ghana,4,African-African
+Ethiopia,Nigeria,4,African-African
+Spain,Morocco,4,African-Non-African
+DO,Mexico,4,Non-African-Non-African
+France,Nigeria,4,African-Non-African
+India,NP,4,Non-African-Non-African
+Italy,Kenya,4,African-Non-African
+Spain,South Korea,4,Non-African-Non-African
+South Korea,Mexico,4,Non-African-Non-African
+South Korea,PR,4,Non-African-Non-African
+Mexico,PR,4,Non-African-Non-African
+France,Kenya,4,African-Non-African
+HU,India,4,Non-African-Non-African
+Colombia,Kenya,4,African-Non-African
+Saudi Arabia,Thailand,4,Non-African-Non-African
+South Korea,Morocco,4,African-Non-African
+India,TW,4,Non-African-Non-African
+BN,Uganda,4,African-Non-African
+Italy,Netherlands,4,Non-African-Non-African
+South Africa,Zimbabwe,4,African-African
+France,Mali,4,African-Non-African
+Australia,NP,3,Non-African-Non-African
+China,South Africa,3,African-Non-African
+India,Italy,3,Non-African-Non-African
+Germany,India,3,Non-African-Non-African
+Spain,South Africa,3,African-Non-African
+Ghana,Nigeria,3,African-African
+Saudi Arabia,Turkiye,3,Non-African-Non-African
+Pakistan,PR,3,Non-African-Non-African
+Mexico,Pakistan,3,Non-African-Non-African
+Spain,Pakistan,3,Non-African-Non-African
+DO,Pakistan,3,Non-African-Non-African
+Malaysia,Pakistan,3,Non-African-Non-African
+Germany,LB,3,Non-African-Non-African
+Australia,Netherlands,3,Non-African-Non-African
+United Kingdom,Kenya,3,African-Non-African
+Italy,South Africa,3,African-Non-African
+Egypt,United Kingdom,3,African-Non-African
+Spain,Tunisia,3,African-Non-African
+Cote d'Ivoire,Morocco,3,African-African
+Bangladesh,United States,3,Non-African-Non-African
+Brazil,India,3,Non-African-Non-African
+India,Sudan,3,African-Non-African
+DR Congo,Ghana,3,African-African
+Indonesia,Saudi Arabia,3,Non-African-Non-African
+France,Tunisia,3,African-Non-African
+Bangladesh,Ethiopia,3,African-Non-African
+Angola,Pakistan,3,African-Non-African
+Egypt,Iraq,3,African-Non-African
+Cote d'Ivoire,France,3,African-Non-African
+Canada,China,3,Non-African-Non-African
+Canada,South Korea,3,Non-African-Non-African
+Egypt,Poland,3,African-Non-African
+Botswana,India,3,African-Non-African
+Australia,Mexico,3,Non-African-Non-African
+South Korea,Nigeria,3,African-Non-African
+Egypt,LB,3,African-Non-African
+Bangladesh,Egypt,3,African-Non-African
+Germany,Morocco,3,African-Non-African
+BH,Saudi Arabia,3,Non-African-Non-African
+BH,Jordan,3,Non-African-Non-African
+South Africa,Zambia,3,African-African
+Ethiopia,Italy,3,African-Non-African
+BH,Egypt,3,African-Non-African
+Canada,Netherlands,3,Non-African-Non-African
+France,Ghana,3,African-Non-African
+United Arab Emirates,Algeria,3,African-Non-African
+Jordan,Tunisia,3,African-Non-African
+United Arab Emirates,Morocco,3,African-Non-African
+RU,Saudi Arabia,3,Non-African-Non-African
+Iraq,Saudi Arabia,3,Non-African-Non-African
+Jordan,Pakistan,3,Non-African-Non-African
+Kenya,Zimbabwe,3,African-African
+Ghana,RU,3,African-Non-African
+Mexico,United States,3,Non-African-Non-African
+Mexico,PH,3,Non-African-Non-African
+Egypt,Morocco,3,African-African
+Spain,India,3,Non-African-Non-African
+India,Oman,3,Non-African-Non-African
+Italy,Morocco,3,African-Non-African
+Australia,Egypt,3,African-Non-African
+Bangladesh,Japan,3,Non-African-Non-African
+India,Vietnam,3,Non-African-Non-African
+Spain,Italy,3,Non-African-Non-African
+Switzerland,Kenya,3,African-Non-African
+Indonesia,Nigeria,3,African-Non-African
+Ethiopia,Zimbabwe,3,African-African
+Kenya,Sudan,3,African-African
+Germany,Sudan,3,African-Non-African
+China,Sierra Leone,3,African-Non-African
+LB,Morocco,3,African-Non-African
+Canada,Nigeria,3,African-Non-African
+Turkiye,United States,3,Non-African-Non-African
+Germany,Pakistan,3,Non-African-Non-African
+China,Germany,3,Non-African-Non-African
+Mexico,Netherlands,3,Non-African-Non-African
+United Arab Emirates,United Kingdom,3,Non-African-Non-African
+Egypt,Turkiye,3,African-Non-African
+Rwanda,Uganda,3,African-African
+Belgium,Tunisia,3,African-Non-African
+India,Netherlands,3,Non-African-Non-African
+Ethiopia,Netherlands,3,African-Non-African
+Ghana,Senegal,2,African-African
+Cote d'Ivoire,Senegal,2,African-African
+Cote d'Ivoire,Saudi Arabia,2,African-Non-African
+DR Congo,Senegal,2,African-African
+DR Congo,Saudi Arabia,2,African-Non-African
+DR Congo,Morocco,2,African-African
+DR Congo,Cote d'Ivoire,2,African-African
+Nigeria,Zambia,2,African-African
+Austria,Italy,2,Non-African-Non-African
+United Arab Emirates,Malaysia,2,Non-African-Non-African
+United Arab Emirates,United States,2,Non-African-Non-African
+United Arab Emirates,India,2,Non-African-Non-African
+United Arab Emirates,Ghana,2,African-Non-African
+Bangladesh,Iran,2,Non-African-Non-African
+PH,United States,2,Non-African-Non-African
+Algeria,India,2,African-Non-African
+Germany,Algeria,2,African-Non-African
+LT,Turkiye,2,Non-African-Non-African
+LT,Nigeria,2,African-Non-African
+Mexico,NP,2,Non-African-Non-African
+Morocco,NP,2,African-Non-African
+Morocco,Mexico,2,African-Non-African
+Brazil,South Africa,2,African-Non-African
+Indonesia,India,2,Non-African-Non-African
+France,India,2,Non-African-Non-African
+Australia,PH,2,Non-African-Non-African
+Egypt,Ethiopia,2,African-African
+France,South Africa,2,African-Non-African
+Kenya,Malawi,2,African-African
+Colombia,Morocco,2,African-Non-African
+United Kingdom,Iran,2,Non-African-Non-African
+Bangladesh,Netherlands,2,Non-African-Non-African
+Poland,Saudi Arabia,2,Non-African-Non-African
+United Arab Emirates,China,2,Non-African-Non-African
+India,Rwanda,2,African-Non-African
+India,Sweden,2,Non-African-Non-African
+LK,Mexico,2,Non-African-Non-African
+Egypt,Spain,2,African-Non-African
+China,Morocco,2,African-Non-African
+China,South Korea,2,Non-African-Non-African
+India,Zimbabwe,2,African-Non-African
+Belgium,Kenya,2,African-Non-African
+Bangladesh,Nigeria,2,African-Non-African
+Australia,Belgium,2,Non-African-Non-African
+Japan,United States,2,Non-African-Non-African
+Kenya,Rwanda,2,African-African
+Ghana,LK,2,African-Non-African
+Belgium,Egypt,2,African-Non-African
+Canada,Kenya,2,African-Non-African
+Nigeria,NP,2,African-Non-African
+Benin,France,2,African-Non-African
+Mexico,Zimbabwe,2,African-Non-African
+Canada,Egypt,2,African-Non-African
+Saudi Arabia,Uganda,2,African-Non-African
+India,Uganda,2,African-Non-African
+Australia,Nigeria,2,African-Non-African
+Morocco,Portugal,2,African-Non-African
+Spain,Nigeria,2,African-Non-African
+Angola,Saudi Arabia,2,African-Non-African
+Malawi,Rwanda,2,African-African
+Ethiopia,Tunisia,2,African-African
+KW,Saudi Arabia,2,Non-African-Non-African
+Egypt,KW,2,African-Non-African
+United Kingdom,Tunisia,2,African-Non-African
+India,Zambia,2,African-Non-African
+Ethiopia,Zambia,2,African-African
+Iraq,RU,2,Non-African-Non-African
+Malaysia,Oman,2,Non-African-Non-African
+Ethiopia,Malaysia,2,African-Non-African
+BG,China,2,Non-African-Non-African
+United Arab Emirates,South Korea,2,Non-African-Non-African
+Kenya,PE,2,African-Non-African
+Sudan,Zimbabwe,2,African-African
+China,Netherlands,2,Non-African-Non-African
+Germany,Zimbabwe,2,African-Non-African
+Ethiopia,Pakistan,2,African-Non-African
+AZ,India,2,Non-African-Non-African
+Egypt,Indonesia,2,African-Non-African
+France,Italy,2,Non-African-Non-African
+Spain,Netherlands,2,Non-African-Non-African
+Australia,Italy,2,Non-African-Non-African
+Kenya,PH,2,African-Non-African
+India,PH,2,Non-African-Non-African
+Australia,Spain,2,Non-African-Non-African
+India,PR,2,Non-African-Non-African
+Jordan,United States,2,Non-African-Non-African
+Angola,India,2,African-Non-African
+Oman,United States,2,Non-African-Non-African
+Colombia,Malawi,2,African-Non-African
+Ethiopia,Turkiye,2,African-Non-African
+Ethiopia,Oman,2,African-Non-African
+Egypt,Ireland,2,African-Non-African
+Morocco,South Africa,2,African-African
+United Arab Emirates,South Africa,2,African-Non-African
+China,Iran,2,Non-African-Non-African
+Canada,France,2,Non-African-Non-African
+Germany,Senegal,2,African-Non-African
+Egypt,Japan,2,African-Non-African
+China,Japan,2,Non-African-Non-African
+RU,Zimbabwe,2,African-Non-African
+Austria,United States,2,Non-African-Non-African
+Austria,Kenya,2,African-Non-African
+Austria,India,2,Non-African-Non-African
+Austria,China,2,Non-African-Non-African
+Iraq,South Africa,2,African-Non-African
+India,Iraq,2,Non-African-Non-African
+France,United Kingdom,2,Non-African-Non-African
+BG,Egypt,2,African-Non-African
+Cameroon,France,2,African-Non-African
+Malaysia,Tunisia,2,African-Non-African
+Japan,Tunisia,2,African-Non-African
+India,Thailand,2,Non-African-Non-African
+India,Japan,2,Non-African-Non-African
+Indonesia,Malaysia,2,Non-African-Non-African
+TW,South Africa,2,African-Non-African
+Indonesia,United States,2,Non-African-Non-African
+Egypt,TW,2,African-Non-African
+Algeria,Turkiye,2,African-Non-African
+Jordan,South Africa,2,African-Non-African
+South Korea,Rwanda,2,African-Non-African
+China,Sweden,2,Non-African-Non-African
+Japan,Poland,2,Non-African-Non-African
+Ghana,South Korea,2,African-Non-African
+Ghana,Japan,2,African-Non-African
+Bangladesh,Poland,2,Non-African-Non-African
+Egypt,Greece,2,African-Non-African
+China,Iraq,2,Non-African-Non-African
+Sudan,South Africa,2,African-African
+Bangladesh,NP,2,Non-African-Non-African
+Australia,Bangladesh,2,Non-African-Non-African
+China,Sudan,2,African-Non-African
+Cote d'Ivoire,India,2,African-Non-African
+Germany,Italy,2,Non-African-Non-African
+Ghana,Jordan,2,African-Non-African
+United Arab Emirates,Jordan,2,Non-African-Non-African
+Australia,Cote d'Ivoire,2,African-Non-African
+Nigeria,Uganda,2,African-African
+Australia,Canada,2,Non-African-Non-African
+Iraq,Nigeria,2,African-Non-African
+Pakistan,United States,2,Non-African-Non-African
+Netherlands,South Africa,2,African-Non-African
+Libya,Malaysia,2,African-Non-African
+Germany,Ethiopia,2,African-Non-African
+Iran,Nigeria,2,African-Non-African
+Colombia,Senegal,2,African-Non-African
+United Kingdom,South Korea,2,Non-African-Non-African
+HU,United States,2,Non-African-Non-African
+Iran,South Africa,2,African-Non-African
+HU,Tunisia,2,African-Non-African
+Canada,Italy,2,Non-African-Non-African
+Nigeria,RU,2,African-Non-African
+Netherlands,PH,2,Non-African-Non-African
+HU,Sudan,2,African-Non-African
+HU,Saudi Arabia,2,Non-African-Non-African
+HU,Iran,2,Non-African-Non-African
+Ghana,South Africa,2,African-African
+Egypt,Netherlands,2,African-Non-African
+Iraq,Pakistan,2,Non-African-Non-African
+Egypt,Ghana,2,African-African
+Belgium,United States,2,Non-African-Non-African
+Belgium,Morocco,2,African-Non-African
+Turkiye,South Africa,2,African-Non-African
+Cameroon,South Africa,2,African-African
+Poland,United States,2,Non-African-Non-African
+Mozambique,Rwanda,2,African-African
+United Arab Emirates,Tunisia,2,African-Non-African
+Saudi Arabia,Senegal,2,African-Non-African
+Ireland,United States,2,Non-African-Non-African
+Netherlands,Tunisia,2,African-Non-African
+Netherlands,Saudi Arabia,2,Non-African-Non-African
+Belgium,Saudi Arabia,2,Non-African-Non-African
+Belgium,Netherlands,2,Non-African-Non-African
+Belgium,Italy,2,Non-African-Non-African
+Morocco,Saudi Arabia,2,African-Non-African
+Colombia,United States,2,Non-African-Non-African
+Colombia,Ethiopia,2,African-Non-African
+Nigeria,Turkiye,2,African-Non-African
+Nigeria,Poland,2,African-Non-African
+Spain,Ethiopia,2,African-Non-African
+Spain,Greece,2,Non-African-Non-African
+Sudan,Turkiye,2,African-Non-African
+Spain,Turkiye,1,Non-African-Non-African
+Ethiopia,Ghana,1,African-African
+Ghana,Kenya,1,African-African
+Italy,Poland,1,Non-African-Non-African
+Ethiopia,Vietnam,1,African-Non-African
+Botswana,United Kingdom,1,African-Non-African
+Botswana,Mexico,1,African-Non-African
+United Kingdom,Mexico,1,Non-African-Non-African
+China,New Zealand,1,Non-African-Non-African
+Brazil,Canada,1,Non-African-Non-African
+BG,United States,1,Non-African-Non-African
+BG,Poland,1,Non-African-Non-African
+BG,Japan,1,Non-African-Non-African
+BG,Italy,1,Non-African-Non-African
+BG,India,1,Non-African-Non-African
+BG,Canada,1,Non-African-Non-African
+BG,Brazil,1,Non-African-Non-African
+Bangladesh,Italy,1,Non-African-Non-African
+Bangladesh,China,1,Non-African-Non-African
+Bangladesh,Canada,1,Non-African-Non-African
+Bangladesh,Brazil,1,Non-African-Non-African
+Bangladesh,BG,1,Non-African-Non-African
+Austria,Poland,1,Non-African-Non-African
+Austria,Japan,1,Non-African-Non-African
+Austria,Egypt,1,African-Non-African
+Canada,Ethiopia,1,African-Non-African
+Netherlands,Turkiye,1,Non-African-Non-African
+Angola,Tunisia,1,African-African
+Angola,Netherlands,1,African-Non-African
+Angola,Kenya,1,African-African
+Angola,Italy,1,African-Non-African
+Angola,Belgium,1,African-Non-African
+Germany,Nigeria,1,African-Non-African
+Netherlands,Sudan,1,African-Non-African
+Iran,Turkiye,1,Non-African-Non-African
+Iran,Sudan,1,African-Non-African
+Iran,Saudi Arabia,1,Non-African-Non-African
+Iran,Netherlands,1,Non-African-Non-African
+HU,Turkiye,1,Non-African-Non-African
+HU,Netherlands,1,Non-African-Non-African
+Egypt,Sudan,1,African-African
+Nigeria,TW,1,African-Non-African
+Iran,TW,1,Non-African-Non-African
+Iran,Pakistan,1,Non-African-Non-African
+Bangladesh,TW,1,Non-African-Non-African
+Bangladesh,Pakistan,1,Non-African-Non-African
+Netherlands,NP,1,Non-African-Non-African
+Nigeria,Netherlands,1,African-Non-African
+Austria,NP,1,Non-African-Non-African
+Austria,Netherlands,1,Non-African-Non-African
+Austria,Nigeria,1,African-Non-African
+Japan,Madagascar,1,African-Non-African
+Egypt,Singapore,1,African-Non-African
+Colombia,France,1,Non-African-Non-African
+United Kingdom,Saudi Arabia,1,Non-African-Non-African
+HU,Kenya,1,African-Non-African
+Brazil,Iran,1,Non-African-Non-African
+KG,Malaysia,1,Non-African-Non-African
+India,KG,1,Non-African-Non-African
+Egypt,KG,1,African-Non-African
+Nigeria,Rwanda,1,African-African
+Namibia,Rwanda,1,African-African
+Morocco,Nigeria,1,African-African
+LB,Nigeria,1,African-Non-African
+Bangladesh,Ghana,1,African-Non-African
+Tanzania,Uganda,1,African-African
+Senegal,United States,1,African-Non-African
+Pakistan,Turkiye,1,Non-African-Non-African
+Germany,Turkiye,1,Non-African-Non-African
+China,Turkiye,1,Non-African-Non-African
+Belgium,France,1,Non-African-Non-African
+Ethiopia,PH,1,African-Non-African
+Pakistan,TW,1,Non-African-Non-African
+LB,TW,1,Non-African-Non-African
+LB,Saudi Arabia,1,Non-African-Non-African
+LB,Malaysia,1,Non-African-Non-African
+Jordan,TW,1,Non-African-Non-African
+Jordan,LB,1,Non-African-Non-African
+MO,Saudi Arabia,1,Non-African-Non-African
+Egypt,MO,1,African-Non-African
+China,MO,1,Non-African-Non-African
+Brazil,Mozambique,1,African-Non-African
+United Kingdom,United States,1,Non-African-Non-African
+South Korea,Poland,1,Non-African-Non-African
+Japan,South Korea,1,Non-African-Non-African
+Ghana,Poland,1,African-Non-African
+Bangladesh,South Korea,1,Non-African-Non-African
+Switzerland,Ghana,1,African-Non-African
+KG,Saudi Arabia,1,Non-African-Non-African
+BG,Saudi Arabia,1,Non-African-Non-African
+BG,Pakistan,1,Non-African-Non-African
+BG,South Korea,1,Non-African-Non-African
+Tunisia,Vietnam,1,African-Non-African
+Saudi Arabia,Vietnam,1,Non-African-Non-African
+Malaysia,Vietnam,1,Non-African-Non-African
+Japan,Vietnam,1,Non-African-Non-African
+Japan,Saudi Arabia,1,Non-African-Non-African
+Japan,Malaysia,1,Non-African-Non-African
+Indonesia,Vietnam,1,Non-African-Non-African
+Indonesia,Tunisia,1,African-Non-African
+Indonesia,Japan,1,Non-African-Non-African
+Austria,Morocco,1,African-Non-African
+Saudi Arabia,TW,1,Non-African-Non-African
+Malaysia,TW,1,Non-African-Non-African
+LB,South Africa,1,African-Non-African
+Ireland,South Africa,1,African-Non-African
+Egypt,Vietnam,1,African-Non-African
+Oman,Turkiye,1,Non-African-Non-African
+India,Turkiye,1,Non-African-Non-African
+TW,Tanzania,1,African-Non-African
+Morocco,Pakistan,1,African-Non-African
+South Korea,South Africa,1,African-Non-African
+Canada,South Africa,1,African-Non-African
+Canada,Iraq,1,Non-African-Non-African
+Ghana,Togo,1,African-African
+Cote d'Ivoire,Togo,1,African-African
+Bangladesh,Vietnam,1,Non-African-Non-African
+Bangladesh,Tunisia,1,African-Non-African
+Bangladesh,Saudi Arabia,1,Non-African-Non-African
+Bangladesh,Malaysia,1,Non-African-Non-African
+Bangladesh,Indonesia,1,Non-African-Non-African
+AL,Italy,1,Non-African-Non-African
+United Arab Emirates,BG,1,Non-African-Non-African
+PE,United States,1,Non-African-Non-African
+Colombia,PE,1,Non-African-Non-African
+Japan,Tanzania,1,African-Non-African
+NP,YE,1,Non-African-Non-African
+Malaysia,YE,1,Non-African-Non-African
+Malaysia,NP,1,Non-African-Non-African
+India,YE,1,Non-African-Non-African
+Egypt,YE,1,African-Non-African
+Egypt,NP,1,African-Non-African
+AL,Belgium,1,Non-African-Non-African
+Pakistan,UZ,1,Non-African-Non-African
+HU,UZ,1,Non-African-Non-African
+HU,Pakistan,1,Non-African-Non-African
+Egypt,UZ,1,African-Non-African
+Norway,Tunisia,1,African-Non-African
+India,RU,1,Non-African-Non-African
+RU,South Africa,1,African-Non-African
+Pakistan,RU,1,Non-African-Non-African
+Malaysia,RU,1,Non-African-Non-African
+Iraq,Malaysia,1,Non-African-Non-African
+Oman,South Africa,1,African-Non-African
+Oman,Saudi Arabia,1,Non-African-Non-African
+Oman,Pakistan,1,Non-African-Non-African
+Jordan,Oman,1,Non-African-Non-African
+United Arab Emirates,Oman,1,Non-African-Non-African
+Ireland,Iraq,1,Non-African-Non-African
+Tunisia,United States,1,African-Non-African
+AL,United States,1,Non-African-Non-African
+AL,Tunisia,1,African-Non-African
+AL,Netherlands,1,Non-African-Non-African
+United Arab Emirates,France,1,Non-African-Non-African
+MN,Tunisia,1,African-Non-African
+Ethiopia,MN,1,African-Non-African
+China,Tunisia,1,African-Non-African
+China,MN,1,Non-African-Non-African
+Sweden,Vietnam,1,Non-African-Non-African
+Iran,Vietnam,1,Non-African-Non-African
+Iran,Sweden,1,Non-African-Non-African
+Algeria,Vietnam,1,African-Non-African
+Algeria,Sweden,1,African-Non-African
+Algeria,Iran,1,African-Non-African
+Turkiye,Tanzania,1,African-Non-African
+Sudan,Tanzania,1,African-African
+Australia,Saudi Arabia,1,Non-African-Non-African
+PS,Tunisia,1,African-Non-African
+United Kingdom,PS,1,Non-African-Non-African
+Benin,LK,1,African-Non-African
+United Arab Emirates,LB,1,Non-African-Non-African
+United Arab Emirates,Germany,1,Non-African-Non-African
+Greece,South Africa,1,African-Non-African
+Greece,Italy,1,Non-African-Non-African
+Ethiopia,Greece,1,African-Non-African
+NP,Zimbabwe,1,African-Non-African
+Nigeria,Zimbabwe,1,African-African
+Mexico,Nigeria,1,African-Non-African
+Kenya,NP,1,African-Non-African
+Benin,Ghana,1,African-African
+Morocco,Sweden,1,African-Non-African
+Pakistan,Uganda,1,African-Non-African
+Nigeria,Senegal,1,African-African
+Kenya,Senegal,1,African-African
+Egypt,France,1,African-Non-African
+Belgium,India,1,Non-African-Non-African
+Belgium,Ethiopia,1,African-Non-African
+Bangladesh,Zimbabwe,1,African-Non-African
+Bangladesh,Belgium,1,Non-African-Non-African
+Australia,Zimbabwe,1,African-Non-African
+Australia,Ethiopia,1,African-Non-African
+Burkina Faso,United States,1,African-Non-African
+Burkina Faso,Japan,1,African-Non-African
+South Korea,Tunisia,1,African-Non-African
+PE,Uganda,1,African-Non-African
+PE,Rwanda,1,African-Non-African
+Cote d'Ivoire,Uganda,1,African-African
+Cote d'Ivoire,Rwanda,1,African-African
+Cote d'Ivoire,PE,1,African-Non-African
+Cote d'Ivoire,Kenya,1,African-African
+France,LK,1,Non-African-Non-African
+Egypt,Finland,1,African-Non-African
+China,Finland,1,Non-African-Non-African
+Brazil,Saudi Arabia,1,Non-African-Non-African
+Brazil,Ghana,1,African-Non-African
+Indonesia,Sudan,1,African-Non-African
+France,PH,1,Non-African-Non-African
+France,Mexico,1,Non-African-Non-African
+Bangladesh,PH,1,Non-African-Non-African
+Bangladesh,France,1,Non-African-Non-African
+France,Mauritania,1,African-Non-African
+India,Malawi,1,African-Non-African
+Ethiopia,NP,1,African-Non-African
+Belgium,Zimbabwe,1,African-Non-African
+Belgium,NP,1,Non-African-Non-African
+Belgium,Nigeria,1,African-Non-African
+Belgium,Mexico,1,Non-African-Non-African
+Poland,XK,1,Non-African-Non-African
+Poland,RU,1,Non-African-Non-African
+Nigeria,XK,1,African-Non-African
+Australia,Sweden,1,Non-African-Non-African
+Australia,Iraq,1,Non-African-Non-African
+IL,Nigeria,1,African-Non-African
+IL,Kenya,1,African-Non-African
+United Kingdom,IL,1,Non-African-Non-African
+Kenya,Turkiye,1,African-Non-African
+Uganda,South Africa,1,African-African
+Iraq,Sweden,1,Non-African-Non-African
+Iran,Tunisia,1,African-Non-African
+Iran,Italy,1,Non-African-Non-African
+Austria,Tunisia,1,African-Non-African
+Austria,Iran,1,Non-African-Non-African
+Japan,Nigeria,1,African-Non-African
+CZ,Germany,1,Non-African-Non-African
+France,IL,1,Non-African-Non-African
+Thailand,United States,1,Non-African-Non-African
+Ghana,Thailand,1,African-Non-African
+Rwanda,Tanzania,1,African-African
+Switzerland,Germany,1,Non-African-Non-African
+Switzerland,CZ,1,Non-African-Non-African
+DR Congo,Kenya,1,African-African
+DR Congo,Germany,1,African-Non-African
+DR Congo,CZ,1,African-Non-African
+DR Congo,Switzerland,1,African-Non-African
+Austria,Germany,1,Non-African-Non-African
+Austria,CZ,1,Non-African-Non-African
+Austria,Switzerland,1,Non-African-Non-African
+Austria,DR Congo,1,African-Non-African
+RU,XK,1,Non-African-Non-African
+Ethiopia,Indonesia,1,African-Non-African
+Ethiopia,Finland,1,African-Non-African
+Colombia,Italy,1,Non-African-Non-African
+Poland,Turkiye,1,Non-African-Non-African
+Spain,Indonesia,1,Non-African-Non-African
+Spain,Finland,1,Non-African-Non-African
+Brazil,Indonesia,1,Non-African-Non-African
+Brazil,Finland,1,Non-African-Non-African
+Brazil,Ethiopia,1,African-Non-African
+Brazil,Spain,1,Non-African-Non-African
+Greece,RO,1,Non-African-Non-African
+Spain,RO,1,Non-African-Non-African
+Egypt,RO,1,African-Non-African
+Ghana,HU,1,African-Non-African
+China,HU,1,Non-African-Non-African
+CZ,Kenya,1,African-Non-African
+Germany,Iraq,1,Non-African-Non-African
+Germany,GE,1,Non-African-Non-African
+LT,Poland,1,Non-African-Non-African
+Bangladesh,Morocco,1,African-Non-African
+Morocco,PH,1,African-Non-African
+Indonesia,PH,1,Non-African-Non-African
+Indonesia,Morocco,1,African-Non-African
+Colombia,PH,1,Non-African-Non-African
+United Kingdom,Gambia,1,African-Non-African
+Canada,Cote d'Ivoire,1,African-Non-African
+LT,South Africa,1,African-Non-African
+LT,United States,1,Non-African-Non-African
+India,LT,1,Non-African-Non-African
+Bangladesh,South Africa,1,African-Non-African
+LB,Pakistan,1,Non-African-Non-African
+Finland,Indonesia,1,Non-African-Non-African
+New Zealand,United States,1,Non-African-Non-African
+New Zealand,Sweden,1,Non-African-Non-African
+Nigeria,Sweden,1,African-Non-African
+Nigeria,New Zealand,1,African-Non-African
+SY,Tunisia,1,African-Non-African
+HU,SY,1,Non-African-Non-African
+Iraq,South Korea,1,Non-African-Non-African
+GE,Saudi Arabia,1,Non-African-Non-African
+GE,South Korea,1,Non-African-Non-African
+GE,Iraq,1,Non-African-Non-African
+GE,India,1,Non-African-Non-African
+Algeria,Saudi Arabia,1,African-Non-African
+Algeria,South Korea,1,African-Non-African
+Algeria,Iraq,1,African-Non-African
+Algeria,GE,1,African-Non-African
+Germany,South Korea,1,Non-African-Non-African
+KW,Qatar,1,Non-African-Non-African
+KW,Morocco,1,African-Non-African
+Spain,Qatar,1,Non-African-Non-African
+Colombia,Indonesia,1,Non-African-Non-African
+Australia,Indonesia,1,Non-African-Non-African
+Australia,Colombia,1,Non-African-Non-African
+Iran,Kenya,1,African-Non-African
+Egypt,Kenya,1,African-African
+Bangladesh,United Kingdom,1,Non-African-Non-African
+Spain,KW,1,Non-African-Non-African
+Egypt,Tunisia,1,African-African
+Germany,Tunisia,1,African-Non-African
+China,Jordan,1,Non-African-Non-African
+BH,Pakistan,1,Non-African-Non-African
+BH,China,1,Non-African-Non-African
+Sweden,United States,1,Non-African-Non-African
+Canada,Tanzania,1,African-Non-African
+Canada,Pakistan,1,Non-African-Non-African
+Spain,Malaysia,1,Non-African-Non-African
+Spain,Libya,1,African-Non-African
+Cote d'Ivoire,Netherlands,1,African-Non-African
+Egypt,LT,1,African-Non-African
+Germany,HU,1,Non-African-Non-African
+China,France,1,Non-African-Non-African
+Egypt,Nigeria,1,African-African
+Algeria,Tunisia,1,African-African
+HU,Morocco,1,African-Non-African
+Iran,United States,1,Non-African-Non-African
+Ethiopia,HU,1,African-Non-African
+Malawi,Uganda,1,African-African
+China,Algeria,1,African-Non-African
+Morocco,Qatar,1,African-Non-African
+Sweden,Turkiye,1,Non-African-Non-African
+Ethiopia,Sweden,1,African-Non-African
+Hong Kong,United States,1,Non-African-Non-African
+Hong Kong,PH,1,Non-African-Non-African
+Hong Kong,Mexico,1,Non-African-Non-African
+Hong Kong,Kenya,1,African-Non-African
+Hong Kong,India,1,Non-African-Non-African
+China,PH,1,Non-African-Non-African
+China,Mexico,1,Non-African-Non-African
+China,Hong Kong,1,Non-African-Non-African
+France,Turkiye,1,Non-African-Non-African
+Benin,Guinea,1,African-African
+South Korea,Uganda,1,African-Non-African
+BN,South Korea,1,Non-African-Non-African
+Pakistan,Tanzania,1,African-Non-African
+South Korea,Tanzania,1,African-Non-African
+Morocco,Oman,1,African-Non-African
+Morocco,Malaysia,1,African-Non-African
+Australia,Hong Kong,1,Non-African-Non-African
+Austria,PH,1,Non-African-Non-African
+Austria,Mexico,1,Non-African-Non-African
+Austria,Hong Kong,1,Non-African-Non-African
+Austria,Australia,1,Non-African-Non-African
+China,Rwanda,1,African-Non-African
+AZ,Pakistan,1,Non-African-Non-African
+AZ,Ethiopia,1,African-Non-African
+AZ,China,1,Non-African-Non-African
+France,Pakistan,1,Non-African-Non-African
+Algeria,Pakistan,1,African-Non-African
+Australia,Tunisia,1,African-Non-African
+Australia,Japan,1,Non-African-Non-African
+Nigeria,Thailand,1,African-Non-African
+Spain,Saudi Arabia,1,Non-African-Non-African
+DO,Saudi Arabia,1,Non-African-Non-African
+DO,India,1,Non-African-Non-African
+Colombia,Saudi Arabia,1,Non-African-Non-African
+Colombia,PR,1,Non-African-Non-African
+Colombia,Pakistan,1,Non-African-Non-African
+Colombia,Mexico,1,Non-African-Non-African
+Colombia,South Korea,1,Non-African-Non-African
+Colombia,India,1,Non-African-Non-African
+Colombia,Spain,1,Non-African-Non-African
+Colombia,DO,1,Non-African-Non-African
+Angola,Colombia,1,African-Non-African
+India,Seychelles,1,African-Non-African
+India,Tanzania,1,African-Non-African
+Nigeria,Vietnam,1,African-Non-African
+Malaysia,United States,1,Non-African-Non-African
+Finland,South Africa,1,African-Non-African
+Finland,India,1,Non-African-Non-African
+Finland,United Kingdom,1,Non-African-Non-African
+United States,Zambia,1,African-Non-African
+Australia,Iran,1,Non-African-Non-African
+Ireland,Saudi Arabia,1,Non-African-Non-African
+Colombia,Germany,1,Non-African-Non-African
+BH,Tunisia,1,African-Non-African
+Canada,Seychelles,1,African-Non-African
+Portugal,Sweden,1,Non-African-Non-African
+India,Portugal,1,Non-African-Non-African
+Ghana,Sweden,1,African-Non-African
+Ghana,Portugal,1,African-Non-African
+Egypt,Portugal,1,African-Non-African
+PR,Saudi Arabia,1,Non-African-Non-African
+Mexico,Saudi Arabia,1,Non-African-Non-African
+Australia,Vietnam,1,Non-African-Non-African
+Ireland,Netherlands,1,Non-African-Non-African
+Ireland,Kenya,1,African-Non-African
+Ireland,India,1,Non-African-Non-African
+China,Ireland,1,Non-African-Non-African
+Australia,Ireland,1,Non-African-Non-African
+Ethiopia,Morocco,1,African-African
+Ethiopia,France,1,African-Non-African
+Australia,South Africa,1,African-Non-African
+DR Congo,PH,1,African-Non-African
+Algeria,Italy,1,African-Non-African
+Kenya,Zambia,1,African-African
+United Arab Emirates,KW,1,Non-African-Non-African
+Ethiopia,Thailand,1,African-Non-African
+BH,United States,1,Non-African-Non-African
+United Arab Emirates,Ethiopia,1,African-Non-African
+Canada,Germany,1,Non-African-Non-African
+Australia,Mali,1,African-Non-African
+Australia,France,1,Non-African-Non-African
+Australia,Germany,1,Non-African-Non-African
+Kenya,Malaysia,1,African-Non-African
+Malaysia,Thailand,1,Non-African-Non-African
+Egypt,Thailand,1,African-Non-African
+Germany,Indonesia,1,Non-African-Non-African
+China,Indonesia,1,Non-African-Non-African
+Nigeria,Tunisia,1,African-African
+Mozambique,United States,1,African-Non-African
+Malawi,South Africa,1,African-African
+Egypt,Mexico,1,African-Non-African
+EC,Mexico,1,Non-African-Non-African
+EC,Egypt,1,African-Non-African
+Cote d'Ivoire,Vietnam,1,African-Non-African
+Mali,Netherlands,1,African-Non-African
+Morocco,Mali,1,African-African
+Kenya,Mali,1,African-African
+Kenya,Morocco,1,African-African
+Italy,Mali,1,African-Non-African
+India,Mali,1,African-Non-African
+Spain,United States,1,Non-African-Non-African
+Spain,Mali,1,African-Non-African
+Spain,Kenya,1,African-Non-African
+Spain,France,1,Non-African-Non-African
+Germany,Netherlands,1,Non-African-Non-African
+Germany,Mali,1,African-Non-African
+Germany,France,1,Non-African-Non-African
+Germany,Spain,1,Non-African-Non-African
+Canada,Mali,1,African-Non-African
+Canada,Spain,1,Non-African-Non-African
+Iraq,Jordan,1,Non-African-Non-African
+Ghana,Turkiye,1,African-Non-African
+Ghana,Iraq,1,African-Non-African
+AZ,Turkiye,1,Non-African-Non-African
+AZ,RU,1,Non-African-Non-African
+AZ,Jordan,1,Non-African-Non-African
+AZ,Iraq,1,Non-African-Non-African
+AZ,Ghana,1,African-Non-African
+France,Saudi Arabia,1,Non-African-Non-African
+United Kingdom,Singapore,1,Non-African-Non-African
+Algeria,Singapore,1,African-Non-African
+Belgium,RU,1,Non-African-Non-African
+Saudi Arabia,Somalia,1,African-Non-African
+Pakistan,Somalia,1,African-Non-African
+Algeria,LB,1,African-Non-African
+Mali,United States,1,African-Non-African
+Nigeria,Portugal,1,African-Non-African
+Greece,Portugal,1,Non-African-Non-African
+Greece,Nigeria,1,African-Non-African
+Cameroon,United States,1,African-Non-African
+Cameroon,Kenya,1,African-African
+Mali,Senegal,1,African-African
+Botswana,Uganda,1,African-African
+Spain,Portugal,1,Non-African-Non-African
+Algeria,Egypt,1,African-African
+CY,Saudi Arabia,1,Non-African-Non-African
+CY,Nigeria,1,African-Non-African
+CY,Iraq,1,Non-African-Non-African
+RU,Turkiye,1,Non-African-Non-African
+Jordan,Turkiye,1,Non-African-Non-African
+Jordan,RU,1,Non-African-Non-African
+Iraq,Turkiye,1,Non-African-Non-African
+Austria,Canada,1,Non-African-Non-African
+Austria,Brazil,1,Non-African-Non-African
+Austria,BG,1,Non-African-Non-African
+Austria,Bangladesh,1,Non-African-Non-African
+Senegal,South Africa,1,African-African
+Pakistan,Sierra Leone,1,African-Non-African
+LK,Nigeria,1,African-Non-African
+Denmark,Egypt,1,African-Non-African
+Ethiopia,United Kingdom,1,African-Non-African
+Egypt,Oman,1,African-Non-African
+LT,Morocco,1,African-Non-African
+Ethiopia,LK,1,African-Non-African
+Canada,Sudan,1,African-Non-African
+Canada,HU,1,Non-African-Non-African
+Ethiopia,TW,1,African-Non-African
+South Korea,Mozambique,1,African-Non-African
+Egypt,New Zealand,1,African-Non-African
+Saudi Arabia,South Sudan,1,African-Non-African
+South Korea,South Sudan,1,African-Non-African
+India,South Sudan,1,African-Non-African
+Italy,Japan,1,Non-African-Non-African
+India,Poland,1,Non-African-Non-African
+China,Poland,1,Non-African-Non-African
+China,Italy,1,Non-African-Non-African
+Canada,Poland,1,Non-African-Non-African
+Canada,Japan,1,Non-African-Non-African
+Brazil,United States,1,Non-African-Non-African
+Brazil,Poland,1,Non-African-Non-African
+Brazil,Japan,1,Non-African-Non-African
+Brazil,Italy,1,Non-African-Non-African
+Brazil,Egypt,1,African-Non-African
+Brazil,China,1,Non-African-Non-African
+LU,United States,1,Non-African-Non-African
+LU,Morocco,1,African-Non-African
+Belgium,LU,1,Non-African-Non-African
+Australia,LU,1,Non-African-Non-African
+Kenya,Tunisia,1,African-African
+Kenya,Saudi Arabia,1,African-Non-African
+Italy,Saudi Arabia,1,Non-African-Non-African
+AZ,South Sudan,1,African-Non-African
+AZ,Saudi Arabia,1,Non-African-Non-African
+AZ,South Korea,1,Non-African-Non-African
+Botswana,China,1,African-Non-African
+Benin,Rwanda,1,African-African
+Belgium,Cameroon,1,African-Non-African
+United Kingdom,RU,1,Non-African-Non-African
+United Kingdom,Ghana,1,African-Non-African
+Denmark,Uganda,1,African-Non-African

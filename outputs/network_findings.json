@@ -1,0 +1,87 @@
+{
+  "country_network_nodes": 117,
+  "country_network_edges": 932,
+  "country_network_density": 0.137,
+  "country_clusters": 9,
+  "top_countries_by_collaboration_strength": {
+    "India": 355,
+    "Egypt": 342,
+    "Saudi Arabia": 323,
+    "United States": 245,
+    "Nigeria": 180
+  },
+  "top_countries_by_betweenness": {
+    "Egypt": 0.361,
+    "India": 0.3522,
+    "Saudi Arabia": 0.2486,
+    "United States": 0.2303,
+    "Nigeria": 0.125
+  },
+  "pct_papers_single_country": 52.9,
+  "pct_papers_with_2plus_african_countries": 9.0,
+  "pct_papers_african_with_non_african_partner": 43.4,
+  "top_african_african_pairs": {
+    "Nigeria - South Africa": 17,
+    "Ethiopia - Kenya": 8,
+    "Kenya - Nigeria": 8,
+    "Nigeria - Tanzania": 6,
+    "Kenya - Tanzania": 5
+  },
+  "top_african_non_african_pairs": {
+    "Egypt - Saudi Arabia": 75,
+    "Ethiopia - India": 43,
+    "China - Egypt": 41,
+    "Egypt - India": 32,
+    "Egypt - United States": 25
+  },
+  "keyword_network_nodes": 45,
+  "keyword_network_edges": 760,
+  "keyword_clusters": {
+    "cluster_1": [
+      "plant disease detection",
+      "convolutional neural networks",
+      "plant disease classification",
+      "transfer learning",
+      "crop disease detection",
+      "plantvillage dataset",
+      "data augmentation",
+      "resnet50"
+    ],
+    "cluster_2": [
+      "crop yield prediction",
+      "random forest",
+      "artificial neural networks",
+      "support vector machine",
+      "maize",
+      "xgboost",
+      "k-nearest neighbors",
+      "vegetation indices"
+    ],
+    "cluster_3": [
+      "food security",
+      "internet of things",
+      "smart agriculture",
+      "sustainable agriculture",
+      "smallholder farmers",
+      "remote sensing",
+      "explainable ai",
+      "crop monitoring"
+    ]
+  },
+  "excluded_generic_keywords": [
+    "agriculture",
+    "artificial intelligence",
+    "artificial neural network",
+    "crop",
+    "crop disease",
+    "crop yield",
+    "deep learning",
+    "machine learning",
+    "neural network",
+    "plant disease",
+    "precision agriculture",
+    "yield",
+    "yield prediction"
+  ],
+  "date_run": "2026-12-12"
+}

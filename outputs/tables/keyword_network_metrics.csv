@@ -1,0 +1,46 @@
+﻿keyword,papers,n_linked_keywords,cooccurrence_strength,betweenness,cluster
+plant disease detection,236,41,572,0.2812,1
+convolutional neural networks,210,44,630,0.2019,1
+plant disease classification,171,37,431,0.0719,1
+transfer learning,128,42,419,0.0317,1
+crop disease detection,83,39,257,0.0,1
+plantvillage dataset,79,33,226,0.0,1
+data augmentation,69,36,200,0.0,1
+resnet50,62,33,245,0.0,1
+plant disease diagnosis,60,36,195,0.0,1
+leaf image classification,59,34,202,0.0,1
+hyperparameter optimization,51,37,121,0.0,1
+mobilenetv2,50,27,161,0.0,1
+vgg16,49,30,195,0.0,1
+early disease detection,45,34,130,0.0,1
+vision transformer,41,33,136,0.0,1
+object detection,40,28,78,0.0,1
+class imbalance,38,37,118,0.0,1
+image classification,38,27,120,0.0,1
+uav imagery,37,33,86,0.0,1
+inceptionv3,36,27,144,0.0,1
+crop yield prediction,203,36,451,0.1364,2
+random forest,192,43,458,0.3187,2
+artificial neural networks,93,31,162,0.0,2
+support vector machine,90,39,247,0.0,2
+maize,74,38,206,0.0,2
+xgboost,70,31,177,0.0,2
+k-nearest neighbors,44,31,127,0.0,2
+vegetation indices,44,30,118,0.0,2
+ensemble learning,41,35,124,0.0,2
+soil moisture,39,27,96,0.0,2
+smallholder farming,38,28,96,0.0,2
+ndvi,38,25,101,0.0,2
+sentinel-2,35,24,102,0.0,2
+shap,34,28,78,0.0,2
+food security,239,44,650,0.4746,3
+internet of things,111,40,284,0.0581,3
+smart agriculture,96,39,259,0.0,3
+sustainable agriculture,89,38,247,0.005,3
+smallholder farmers,73,38,190,0.0,3
+remote sensing,59,34,153,0.0,3
+explainable ai,55,40,177,0.019,3
+crop monitoring,46,29,119,0.0,3
+sub-saharan africa,42,36,121,0.0,3
+unmanned aerial vehicles,37,25,79,0.0,3
+artificial intelligence in agriculture,34,23,100,0.0,3
