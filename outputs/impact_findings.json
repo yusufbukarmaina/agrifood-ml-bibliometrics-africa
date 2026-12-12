@@ -1,0 +1,62 @@
+{
+  "papers": 1346,
+  "papers_with_fwci": 1256,
+  "median_fwci": 1.52,
+  "mean_fwci": 4.49,
+  "pct_in_global_top10": 35.0,
+  "pct_in_global_top1": 12.6,
+  "impact_by_collaboration_type": {
+    "Single country": {
+      "papers": 712,
+      "median_fwci": 0.61,
+      "pct_top10": 21.4
+    },
+    "African + non-African partners": {
+      "papers": 584,
+      "median_fwci": 2.78,
+      "pct_top10": 50.7
+    },
+    "Several African countries only": {
+      "papers": 50,
+      "median_fwci": 2.31,
+      "pct_top10": 41.9
+    }
+  },
+  "highest_median_fwci_countries": {
+    "Pakistan": 6.59,
+    "South Korea": 6.24,
+    "Italy": 5.66,
+    "Saudi Arabia": 4.6,
+    "Spain": 4.23
+  },
+  "most_productive_countries_fwci": {
+    "Nigeria": 0.35,
+    "Egypt": 3.22,
+    "Morocco": 1.78,
+    "India": 3.42,
+    "Saudi Arabia": 4.6
+  },
+  "pct_papers_with_sdg_tag": 97.3,
+  "pct_papers_tagged_sdg2_zero_hunger": 93.1,
+  "top_sdgs": {
+    "SDG 2: Zero hunger": 1253,
+    "SDG 9: Industry, innovation and infrastructure": 274,
+    "SDG 13: Climate action": 173,
+    "SDG 15: Life on land": 113,
+    "SDG 6: Clean water and sanitation": 49
+  },
+  "pct_papers_with_funder": 32.8,
+  "top_funders": {
+    "Science and Technology Development Fund": 27,
+    "Princess Nourah Bint Abdulrahman University": 27,
+    "King Saud University": 20,
+    "National Natural Science Foundation of China": 19,
+    "National Research Foundation": 19
+  },
+  "highest_impact_topics": {
+    "Remote sensing and vegetation indices": 2.53,
+    "Plant disease detection: deep learning overview": 2.18,
+    "Weed detection and UAV imagery": 2.11
+  },
+  "date_run": "2026-12-12"
+}
