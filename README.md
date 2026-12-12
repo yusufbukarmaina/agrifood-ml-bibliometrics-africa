@@ -31,7 +31,7 @@ Bibliometric analysis, network analysis (networkx), topic modelling (BERTopic).
 
 ## Status
 Day 1: environment set up. Work in progress.
-Day 2: data collected (YOUR_NUMBER records). Next: cleaning pipeline.
+Day 2: data collected (YOUR_NUMBER records). Next: cleaning pipeline. 
 
 ## Author
 Yusuf Bukar Maina | MSc Data Science and Analytics | ORCiD: 0009-0003-7018-7640
