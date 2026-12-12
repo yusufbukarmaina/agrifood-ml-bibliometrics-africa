@@ -390,7 +390,7 @@ function yearChart(r){
   const labels=ys.map(y=>y===D.meta.partial_year? y+"*" : String(y));
   Plotly.react("ch_year",[{x:labels,y:ys.map(y=>cnt[y]),type:"bar",
     marker:{color:css("--green")},hovertemplate:"%{x}: %{y} papers<extra></extra>"}],
-    base({yaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers"},xaxis:{type:"category",automargin:true}}),CFG);
+    base({yaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers",automargin:true},xaxis:{type:"category",automargin:true}}),CFG);
   $("n_year").textContent="* "+D.meta.partial_year+" is a partial year.";
 }
 
@@ -401,7 +401,7 @@ function countryChart(r){
     x:top.map(e=>e[1]), y:top.map(e=>D.countries[+e[0]]),
     marker:{color:top.map(e=>D.afr[+e[0]]? css("--green") : css("--grey"))},
     hovertemplate:"%{y}: %{x} papers<extra></extra>"}],
-    base({margin:{l:10,r:12,t:8,b:36},xaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers"},
+    base({margin:{l:10,r:12,t:8,b:36},xaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers",automargin:true},
           yaxis:{automargin:true}}),CFG);
 }
 
@@ -413,7 +413,7 @@ function topicChart(r){
     customdata:top.map(e=>D.topics[+e[0]]),
     marker:{color:css("--green")},
     hovertemplate:"%{customdata}: %{x} papers<extra></extra>"}],
-    base({xaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers"},yaxis:{automargin:true}}),CFG);
+    base({xaxis:{gridcolor:css("--line"),zeroline:false,title:"Papers",automargin:true},yaxis:{automargin:true}}),CFG);
 }
 
 function collabChart(r){
@@ -428,7 +428,7 @@ function collabChart(r){
     marker:{color:css("--green")},
     customdata:out.map(o=>[o.n,o.med===null? "n/a" : o.med.toFixed(2)]),
     hovertemplate:"%{x}<br>Papers: %{customdata[0]}<br>Median FWCI: %{customdata[1]}<br>In top 10%: %{y}%<extra></extra>"}],
-    base({yaxis:{gridcolor:css("--line"),zeroline:false,title:"% in global top 10%",rangemode:"tozero"},
+    base({yaxis:{gridcolor:css("--line"),zeroline:false,title:"% in global top 10%",rangemode:"tozero",automargin:true},
           xaxis:{automargin:true},margin:{l:10,r:12,t:24,b:36},
           shapes:[{type:"line",xref:"paper",x0:0,x1:1,yref:"y",y0:10,y1:10,
                    line:{color:css("--coral"),dash:"dash",width:1.5}}]}),CFG);
