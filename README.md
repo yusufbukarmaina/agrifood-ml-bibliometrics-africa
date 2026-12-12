@@ -1,5 +1,7 @@
 # Mapping Machine Learning Research for Crop Yield and Plant Disease in Africa
 
+**Live dashboard:** https://yusufbukarmaina.github.io/agrifood-ml-bibliometrics-africa/
+
 ## Research question
 
 Which countries, institutions and topics drive machine learning research for
