@@ -80,6 +80,28 @@ Full tables are in `outputs/tables/` and interactive charts in `outputs/figures/
 - **Research themes (keyword clusters):** (1) deep learning for plant disease detection,
   (2) machine learning for crop yield prediction, (3) smart agriculture and food-security applications.
 
+### Topic modelling (TF-IDF + NMF, 1,170 papers with abstracts)
+- Ten topics identified; largest are crop yield prediction (15.1%), AI/climate/food-systems
+  adoption (14.1%) and hybrid and lightweight deep learning frameworks (13.2%).
+- The share of papers on hybrid/lightweight frameworks (+15.5 pp) and AI-for-food-systems
+  themes (+8.9 pp) rose after 2022, while basic CNN classification (-8.4 pp) and general plant
+  disease detection (-7.4 pp) fell.
+- Note: shares are percentages of each period's papers; each paper is assigned to its dominant topic.
+
+### Impact, SDGs and funders (open proxy using OpenAlex)
+Overton and Altmetric require institutional access; as an open proxy, this project uses
+OpenAlex field-weighted citation impact (FWCI), SDG classification and funder data.
+
+- **Field-normalised impact:** median FWCI 1.52 (1,256 papers with FWCI). 35.0% of papers are in the
+  global top 10% by OpenAlex's subfield/year/type baseline; baselines may understate citation norms
+  in this fast-growing niche.
+- **Collaboration and impact:** papers with African and non-African co-authors have median FWCI 2.78
+  (50.7% in top 10%) vs 0.61 (21.4%) for single-country papers. This is an association, not proof of causation.
+- **SDG alignment:** 93.1% of papers are tagged SDG 2 (Zero Hunger) by OpenAlex's classifier, followed by
+  SDG 9 (274 papers), SDG 13 (173) and SDG 15 (113).
+- **Funding:** 32.8% of papers list a funder in OpenAlex; coverage is incomplete.
+- **Scope note:** country-level FWCI covers only papers with an African co-author.
+
 ## Status
 
 Day 1: environment set up. Work in progress.
