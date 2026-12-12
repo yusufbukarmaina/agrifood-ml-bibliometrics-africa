@@ -1,0 +1,31 @@
+﻿country_code,country,region,papers,share_of_papers_pct
+IN,India,Non-African,132,9.8
+SA,Saudi Arabia,Non-African,127,9.4
+US,United States,Non-African,99,7.4
+CN,China,Non-African,73,5.4
+FR,France,Non-African,47,3.5
+GB,United Kingdom,Non-African,42,3.1
+KR,South Korea,Non-African,31,2.3
+PK,Pakistan,Non-African,31,2.3
+DE,Germany,Non-African,26,1.9
+MY,Malaysia,Non-African,25,1.9
+NL,Netherlands,Non-African,25,1.9
+CA,Canada,Non-African,24,1.8
+ES,Spain,Non-African,22,1.6
+AE,United Arab Emirates,Non-African,20,1.5
+MX,Mexico,Non-African,19,1.4
+JO,Jordan,Non-African,19,1.4
+IT,Italy,Non-African,18,1.3
+HU,HU,Non-African,16,1.2
+AU,Australia,Non-African,16,1.2
+BD,Bangladesh,Non-African,13,1.0
+TR,Turkiye,Non-African,13,1.0
+RU,RU,Non-African,11,0.8
+IR,Iran,Non-African,10,0.7
+JP,Japan,Non-African,10,0.7
+IQ,Iraq,Non-African,9,0.7
+CO,Colombia,Non-African,9,0.7
+BE,Belgium,Non-African,9,0.7
+ID,Indonesia,Non-African,9,0.7
+SE,Sweden,Non-African,9,0.7
+LB,LB,Non-African,8,0.6

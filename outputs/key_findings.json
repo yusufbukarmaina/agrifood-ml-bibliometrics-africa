@@ -1,0 +1,28 @@
+{
+  "papers": 1346,
+  "years_covered": "2015-2026",
+  "papers_2022": 106,
+  "papers_2025": 354,
+  "growth_2022_to_2025_x": 3.3,
+  "top_5_countries": {
+    "Nigeria": 315,
+    "Egypt": 252,
+    "Morocco": 161,
+    "India": 132,
+    "Saudi Arabia": 127
+  },
+  "african_countries_represented": 41,
+  "top_african_country": "Nigeria",
+  "top_non_african_partner": "India",
+  "top_institution": "Université Mohammed VI Polytechnique",
+  "top_journal": "Scientific Reports",
+  "pct_international_collab": 47.1,
+  "median_citations": 4.0,
+  "mean_citations": 28.1,
+  "pct_papers_zero_citations": 27.3,
+  "top10pct_papers_share_of_citations": 66.9,
+  "pct_open_access": 86.6,
+  "median_citations_international": 12.0,
+  "median_citations_single_country": 1.5,
+  "date_run": "2026-12-12"
+}
