@@ -85,14 +85,22 @@ def build_tables(records):
                 "author_position": a.get("author_position"),
             }
             insts = a.get("institutions") or []
-            if insts:
-                for inst in insts:
-                    auth.append({**base,
-                                 "institution_id": short_id(inst.get("id")),
-                                 "institution": inst.get("display_name"),
-                                 "institution_type": inst.get("type"),
-                                 "country_code": inst.get("country_code")})
-            else:
+            covered = set()
+            for inst in insts:
+                covered.add(inst.get("country_code"))
+                auth.append({**base,
+                             "institution_id": short_id(inst.get("id")),
+                             "institution": inst.get("display_name"),
+                             "institution_type": inst.get("type"),
+                             "country_code": inst.get("country_code")})
+            # Countries OpenAlex assigns to the authorship (e.g. from the raw
+            # affiliation text) that no listed institution covers. The Africa
+            # filter used in collect_data.py relies on these.
+            extra = [c for c in (a.get("countries") or []) if c not in covered]
+            for cc in extra:
+                auth.append({**base, "institution_id": None, "institution": None,
+                             "institution_type": None, "country_code": cc})
+            if not insts and not extra:
                 auth.append({**base, "institution_id": None, "institution": None,
                              "institution_type": None, "country_code": None})
 
