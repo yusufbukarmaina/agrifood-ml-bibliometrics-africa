@@ -1,0 +1,31 @@
+﻿topic,label,rank,title,year,citations,doi
+1,Plant disease detection: deep learning overview,1,An advanced deep learning models-based plant disease detection: A review of recent research,2023,838,10.3389/fpls.2023.1158933
+1,Plant disease detection: deep learning overview,2,Deep Learning in Plant Diseases Detection for Agricultural Crops: A Survey,2020,134,10.4018/ijssmet.2020040103
+1,Plant disease detection: deep learning overview,3,A Review of CNN-Based Techniques for Accurate Plant Disease Detection,2023,6,10.21608/ijci.2023.235519.1135
+2,Crop yield prediction and regression models,1,Wheat Yield Prediction Based on Random Forest Method,2025,2,10.20944/preprints202502.1837.v2
+2,Crop yield prediction and regression models,2,Application of XGBoost Regression in Maize Yield Prediction,2023,5,10.9734/ajpas/2023/v24i1513
+2,Crop yield prediction and regression models,3,Comparing Machine Learning Algorithms for Rice Yield Prediction in Adamawa and Cross Rivers States of Nigeria,2024,2,10.54287/gujsa.1503494
+3,"AI, climate and food-systems adoption",1,Digital innovations in climate-smart agriculture: a review of technologies for climate adaptation and resilience with implications for Sub-Saharan Africa,2026,8,10.3389/fagro.2026.1902177
+3,"AI, climate and food-systems adoption",2,"ARTIFICIAL INTELLIGENCE AND SMART FARMING IN NIGERIA: ENHANCING AGRICULTURAL PRODUCTIVITY, SUSTAINABILITY, AND INCLUSIVE ECONOMIC GROWTH",2026,0,10.5281/zenodo.20181607
+3,"AI, climate and food-systems adoption",3,Artificial Intelligence Adoption and Sustainable Agricultural Productivity: Implications for Food Security and Rural Development in Sub-Saharan Africa,2026,0,10.5281/zenodo.24128947
+4,Hybrid and lightweight deep learning frameworks,1,Comparative and edge-hybrid modeling of EfficientNetV2 and MobileNetV2 for multi-classcrop disease classification with statistical validation,2025,12,10.55056/jec.905
+4,Hybrid and lightweight deep learning frameworks,2,Explainability-guided optimization of lightweight deep learning models for wheat disease classification,2026,0,10.1016/j.iswa.2026.200744
+4,Hybrid and lightweight deep learning frameworks,3,MAF-Net: A Multi-Stream Collaborative Attention Fusion Network for Fine Grained Tomato Leaf Disease Classification,2026,0,10.4236/ojapps.2026.169203
+5,Remote sensing and vegetation indices,1,"Retrieving leaf area index and crop yield from Landsat and Sentinel 2 earth observation satellites in Lake Tana sub basin, northwestern Ethiopia",2026,0,10.1007/s44274-026-00981-0
+5,Remote sensing and vegetation indices,2,Evaluation of different spectral indices for wheat lodging assessment using machine learning algorithms,2025,10,10.1038/s41598-025-09109-5
+5,Remote sensing and vegetation indices,3,Crop-Mask Thresholds Optimization for Vegetation Indices in MODIS-Based Corn Yield Estimation at the United States,2026,1,10.1109/jstars.2026.3669456
+6,"IoT, smart farming and irrigation",1,Intelligent and Smart Irrigation Control System Using IoT Technology for Smart Farming Application,2024,0,
+6,"IoT, smart farming and irrigation",2,Machine Learning Algorithms for Integrating IoT Sensor into a Smart Irrigation system,2026,0,10.46676/ij-fanres.v6i4.511
+6,"IoT, smart farming and irrigation",3,A Microservice_Based Iot Framework with Machine Learning Approaches for Drip irrigation scheduling in Rwanda’s Cyohoha Sud Region.,2025,0,10.52783/jisem.v10i41s.8015
+7,Leaf image disease detection (tomato),1,"Tomato Plant Leaf Disease Detection Using Image Recognition: A Case Study of Mlali in Morogoro Region, Tanzania",2023,4,10.24018/compute.2023.3.4.114
+7,Leaf image disease detection (tomato),2,Tomato Leaf Disease Detection Using Transfer Learning with EfficientNetB3: A CNN-Based Approach,2025,2,10.4314/cajost.v7i3.18
+7,Leaf image disease detection (tomato),3,Early Detection of Tomato Leaf Diseases Using a Deep Learning Approach. A Field-Based Implementation in Ghana,2026,1,10.31586/ujfs.2026.6341
+8,CNN-based image classification,1,Automated Initialization Method in Convolutional Neural Networks using BO Applied to Plant Disease Classification,2025,2,10.19139/soic-2310-5070-2380
+8,CNN-based image classification,2,A Precision Agricultural Application: Manggis Fruit Classification Using Hybrid Deep Learning,2021,10,10.18280/ria.350503
+8,CNN-based image classification,3,Sesame Plant Disease Classification Using Deep Convolution Neural Networks,2025,4,10.3390/app15042124
+9,Soil nutrients and fertilizer recommendation,1,Machine Learning Based Soil Fertility Prediction,2026,0,10.59890/ijsss.v4i1.179
+9,Soil nutrients and fertilizer recommendation,2,Application of random forest and hierarchical clustering models for crop and fertilizer recommendation to farmers,2025,14,10.4314/njt.v44i1.13
+9,Soil nutrients and fertilizer recommendation,3,Fertilizer Recommender using XGBoost and Random Forest,2026,0,10.20894/ijdmta.102.015.001.005
+10,Weed detection and UAV imagery,1,Detection of weeds in teff crops using deep learning and UAV imagery for precision herbicide application,2025,20,10.1038/s41598-025-15380-3
+10,Weed detection and UAV imagery,2,Effect of varying training epochs of a Faster Region-Based Convolutional Neural Network on the Accuracy of an Automatic Weed Classification Scheme,2022,98,10.1016/j.atech.2022.100128
+10,Weed detection and UAV imagery,3,Improved Real-Time Weed Detection and Assessment Framework Using an Enhanced Yolov8n Model,2025,0,10.64388/irev9i4-1711189-8606

@@ -1,0 +1,26 @@
+{
+  "method": "TF-IDF (unigrams and bigrams) + Non-negative Matrix Factorisation (scikit-learn)",
+  "n_topics": 10,
+  "papers_modelled": 1170,
+  "papers_total": 1346,
+  "vocabulary_size": 5959,
+  "largest_topics": {
+    "Crop yield prediction and regression models": 177,
+    "AI, climate and food-systems adoption": 165,
+    "Hybrid and lightweight deep learning frameworks": 155
+  },
+  "fastest_growing_topics": {
+    "Hybrid and lightweight deep learning frameworks": 15.5,
+    "AI, climate and food-systems adoption": 8.9,
+    "IoT, smart farming and irrigation": 2.6
+  },
+  "fastest_shrinking_topics": {
+    "CNN-based image classification": -8.4,
+    "Plant disease detection: deep learning overview": -7.4,
+    "Remote sensing and vegetation indices": -6.4
+  },
+  "split_year": 2022,
+  "papers_up_to_split": 170,
+  "papers_after_split": 1000,
+  "date_run": "2026-12-12"
+}
