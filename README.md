@@ -50,12 +50,32 @@ OpenAlex (open scholarly index, CC0 licence), accessed through the REST API.
 
 Bibliometric analysis, network analysis (networkx), topic modelling (BERTopic).
 
+## Key findings (descriptive analysis)
+Based on 1,346 papers (2015-2026, data to 12 December 2026) with at least one
+African-affiliated author.
+
+- **Rapid growth:** output rose from 106 papers in 2022 to 354 in 2025 (3.3x).
+- **Concentrated leadership:** Nigeria (315 papers), Egypt (252) and Morocco (161)
+  lead; 41 of 54 African countries are represented.
+- **Asia-Africa links:** India and Saudi Arabia are the top non-African partners.
+- **International collaboration:** 47.1% of papers involve authors from two or more countries.
+- **Unequal impact:** the top 10% of papers receive 66.9% of citations; 27.3% are uncited.
+- **Open access:** 86.6% of papers are open access.
+- **Top venue and institution:** Scientific Reports; Université Mohammed VI Polytechnique.
+
+*Notes: country counts overlap because papers with authors from several countries
+count once per country. Median citations are higher for internationally co-authored
+papers (12 vs 1.5), but this is an association and partly reflects paper age.*
+
+Full tables are in `outputs/tables/` and interactive charts in `outputs/figures/`.
+
 ## Status
 
 Day 1: environment set up. Work in progress.
-Day 2: data collected (YOUR_NUMBER records). Next: cleaning pipeline. 
 
 Day 2: data collected (YOUR\_NUMBER records). Next: cleaning pipeline.
+
+Day 4: descriptive analysis complete. Next: network analysis.
 
 ## Author
 
