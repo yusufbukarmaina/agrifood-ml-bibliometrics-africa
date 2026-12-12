@@ -46,6 +46,7 @@ OpenAlex (open scholarly index, CC0 licence), accessed through the REST API.
 - Records are a snapshot taken on the extraction date, and citation counts change over time.
 >>>>>>> af495f80d2a1570a54e3592abdbf13aa20f9c40f
 
+
 ## Methods
 
 Bibliometric analysis, network analysis (networkx), topic modelling (BERTopic).
@@ -79,6 +80,14 @@ Full tables are in `outputs/tables/` and interactive charts in `outputs/figures/
   strongest intra-African link is Nigeria-South Africa (17).
 - **Research themes (keyword clusters):** (1) deep learning for plant disease detection,
   (2) machine learning for crop yield prediction, (3) smart agriculture and food-security applications.
+
+### Topic modelling (TF-IDF + NMF, 1,170 papers with abstracts)
+- Ten topics identified; largest are crop yield prediction (15.1%), AI/climate/food-systems
+  adoption (14.1%) and hybrid and lightweight deep learning frameworks (13.2%).
+- The share of papers on hybrid/lightweight frameworks (+15.5 pp) and AI-for-food-systems
+  themes (+8.9 pp) rose after 2022, while basic CNN classification (-8.4 pp) and general plant
+  disease detection (-7.4 pp) fell.
+- Note: shares are percentages of each period's papers; each paper is assigned to its dominant topic.
 
 ## Status
 
