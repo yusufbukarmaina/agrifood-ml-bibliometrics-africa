@@ -1,0 +1,10 @@
+.env*
+*.env
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
