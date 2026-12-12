@@ -69,6 +69,17 @@ papers (12 vs 1.5), but this is an association and partly reflects paper age.*
 
 Full tables are in `outputs/tables/` and interactive charts in `outputs/figures/`.
 
+### Network analysis
+- **Connectivity differs from volume:** Nigeria leads in output (315 papers) but ranks 5th in
+  collaboration strength; India, Egypt and Saudi Arabia are the best-connected countries.
+- **Bridges:** Egypt and India have the highest betweenness centrality (0.36, 0.35).
+- **Collaboration pattern:** 52.9% of papers are single-country; 43.4% pair African authors
+  with non-African partners; only 9.0% involve two or more African countries.
+- **Strongest links:** Egypt-Saudi Arabia (75 joint papers), Ethiopia-India (43), China-Egypt (41);
+  strongest intra-African link is Nigeria-South Africa (17).
+- **Research themes (keyword clusters):** (1) deep learning for plant disease detection,
+  (2) machine learning for crop yield prediction, (3) smart agriculture and food-security applications.
+
 ## Status
 
 Day 1: environment set up. Work in progress.
