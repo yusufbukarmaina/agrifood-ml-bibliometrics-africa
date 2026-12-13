@@ -2,6 +2,8 @@
 
 **Live dashboard:** https://yusufbukarmaina.github.io/agrifood-ml-bibliometrics-africa/
 
+**Technical report:** https://yusufbukarmaina.github.io/agrifood-ml-bibliometrics-africa/Yusuf_Bukar_Maina_Technical_Report_2026.pdf
+
 ## Research question
 
 Which countries, institutions and topics drive machine learning research for
